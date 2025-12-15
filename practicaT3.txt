@@ -1,0 +1,31 @@
+Realiza las siguientes tareas a partir del código desarrollado en la práctica del tema 3 en el
+módulo de Programación. Ten en cuenta que deberás resolver las tareas de control de versiones
+utilizando la versión de terminal de Git. Puedes optar por emplear una herramienta con interfaz
+gráfica, pero deberás adjuntar capturas de pantalla del proceso, y solo se contabilizará el 75%
+de la puntuación.
+1. (0,75) Crea un repositorio valiéndote de Git para la práctica del tema 3 (PRG) y añade
+un archivo practicaT3.txt que contenga el enunciado de la práctica. Incorpora el enlace
+al repositorio en GitHub.
+2. (0,75) Sube a la rama master la clase practica3. Añade como comentario la versión de la
+práctica y la fecha de realización.
+3. (1) Considera el código de la ampliación del tema 3 (arrays); si no la has realizado,
+puedes utilizar una clase sin implementación con el nombre correspondiente. Incorpora
+al repositorio las siguientes ramas, añadiendo las clases especificadas:
+a. Arrays. Añade las clases TestArray y Main (si no utilizaste clase Main para
+probar TestArray, crea una ahora).
+b. Experimental. Crea y añade a esta rama las clases sin implementación
+EstructurasDatos, ArrayPlus y la clase TestArray.
+4. (1) Sube al repositorio remoto los cambios de todas las ramas, y elimina el duplicado de
+la clase TestArray en la rama Experimental.
+5. (1) Actualiza y descarga los datos del repositorio remoto tras el cambio del ejercicio
+anterior.
+Entornos de Desarrollo 1ºDAM Curso 25/26
+2
+6. (1) Fusiona las diferentes ramas una por una con la rama master. Resuelve los conflictos
+que puedan surgir, y actualiza el repositorio remoto tras la fusión.
+7. (2) Documenta todas las clases con JavaDoc elaboradas en la práctica del tema 3 de
+Programación, indicando para todas ellas: nombre de la clase, descripción, autor y
+versión.
+8. (2,5) Documenta los métodos de la clase TestArray. De cada método, asegúrate de
+incluir una breve descripción de lo que hace el método, y las etiquetas siguientes según
+corresponda: see, param, return, throw.
